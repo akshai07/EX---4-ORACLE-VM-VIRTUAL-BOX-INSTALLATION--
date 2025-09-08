@@ -8,7 +8,7 @@ To install Oracle VM VirtualBox, a free and open-source hosted hypervisor, on a 
 ●A system with Oracle VM VirtualBox installed.  At least 4 GB RAM and 20 GB free disk space.
 ●  Kali Linux ISO image, which can be downloaded from the official website.
 
-## Procedure:
+## Procedure: 
 Step 1: Download VirtualBox
 
  Go to the VirtualBox official website: VirtualBox Downloads  Choose the appropriate version for your operating system:
